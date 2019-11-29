@@ -1,2 +1,2 @@
 Todo-list-app is created to make day easier. In a world of multitasking it is easy to get lost count on what is and what should be done. This simple but efficient application keeps track of your daily tasking letting you ,with just one click, to mark ones that are completed, or not completed. Also it keeps evidence of all the things you did, so you know exactly how your day was. 
- https://drive.google.com/file/d/1z_yeFPq1ArWq9JO0aT9BfGC2TUwBZuk5/view?usp=sharing
+ ![todoall](https://user-images.githubusercontent.com/25950268/69867245-8c8ad000-12a6-11ea-8f66-7d0b788517a7.png)
