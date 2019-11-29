@@ -1,0 +1,2 @@
+## todo-list-app architecture ## 
+**todo-list-app** is written in JavaScript MVC (Model-View-Controller) software design pattern. This is done to separate internal representations of information from the ways information is presented to and accepted from the user, allowing code reuse and parallel development. **Controller** listens to actions (performed by user) from **View **, and calls **Model** to execute it and display results of operation through **View** again.
