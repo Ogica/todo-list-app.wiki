@@ -6,4 +6,13 @@ Todo-list-app is created to make your day easier. In a world of multitasking it 
 **[Introduction](https://github.com/Ogica/todo-list-app/wiki/1.-Introduction)**  
 **[List of files](https://github.com/Ogica/todo-list-app/wiki/02.-List-of-files)**  
 **[Model](https://github.com/Ogica/todo-list-app/wiki/03.-Model)**  
+**[Controller](https://github.com/Ogica/todo-list-app/wiki/04.-Controller)**  
+**[View](https://github.com/Ogica/todo-list-app/wiki/05.-View)**  
+**[Additional files](https://github.com/Ogica/todo-list-app/wiki/06.-Additional-files)**  
+**[Bug fixing](https://github.com/Ogica/todo-list-app/wiki/07.-Bug-fixing)**  
+**[Tests](https://github.com/Ogica/todo-list-app/wiki/08.-Tests)**  
+**[Audit competitor site](https://github.com/Ogica/todo-list-app/wiki/09.-Audit-competitor-site)**    
+**[Audit todo list app](https://github.com/Ogica/todo-list-app/wiki/10.-Audit-todo-list-app)**  
+**[Comparative analysis](https://github.com/Ogica/todo-list-app/wiki/11.-Comparative-analysis)**   
+  
  
