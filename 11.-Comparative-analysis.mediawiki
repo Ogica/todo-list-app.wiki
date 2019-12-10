@@ -28,6 +28,18 @@
 * Idle 37861 ms
 * Total 45053 ms
 |-
+! scope="row"| Opportunities 
+| * Inlining critical scripts in HTML
+* Configure Cache-Control HTTP
+
+| | * Change image format for the one with superior compression & quality characteristics 
+* Remove unnecessary data
+* Link preconnect
+* Painting 776ms
+* Inline links and scripts that are required for first paint in HTML
+* Inline critical CSS into the of the HTML
+* Deliver smaller JS payloads.
+|-
 ! scope="row" colspan="2"| Total
 | $1.90
 |}
