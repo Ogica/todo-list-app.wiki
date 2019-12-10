@@ -12,7 +12,7 @@
 | 99
 | 55
 |-
-! scope="row"| 
+! scope="row"|
 | * Loading 27ms
 * Scripting 194ms
 * Rendering 11ms
@@ -39,6 +39,47 @@
 * Inline links and scripts that are required for first paint in HTML
 * Inline critical CSS into the of the HTML
 * Deliver smaller JS payloads.
+|-
+! colspan="3"| Accessibility
+|-
+! scope="row"| Score
+| 60
+| 38
+|-
+! scope="row"| Opportunities 
+| * associate label tag to input tag in index.html
+| | * Background and foreground colors do not have a sufficient contrast ratio 
+* Improve the semantics of the controls in your application
+*  All informative  elements have short, descriptive alternate text and all decorative  elements have empty alt attributes
+* Form elements do not have associated labels
+* <html> element does not have a [lang] attribute
+|-
+! colspan="3"| Best Practice
+|-
+! scope="row"| Score
+| 79
+| 71
+|-
+! scope="row"| Opportunities 
+| * Does not use HTTPS
+* Does not use HTTP/2 for all of its resources
+* Browser errors were logged to the console
+| | * Does not use HTTPS
+* Does not use HTTP/2 for all of its resources
+*  Browser errors were logged to the console
+|-
+! colspan="3"| SEO
+|-
+! scope="row"| Score
+| 79
+| 78
+|-
+! scope="row"| Opportunities 
+| * Does not have a (meta name="viewport") tag with width or initial-scale
+*Document does not have a meta description
+| | * Does not have a (meta name="viewport") tag with width or initial-scale
+* Improve the semantics of the controls in your application
+
 |-
 ! scope="row" colspan="2"| Total
 | $1.90
