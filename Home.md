@@ -14,6 +14,6 @@ Todo-list-app is created to make your day easier. In a world of multitasking it 
 **[Tests](https://github.com/Ogica/todo-list-app/wiki/08.-Tests)**  
 **[Audit competitor site](https://github.com/Ogica/todo-list-app/wiki/09.-Audit-competitor-site)**    
 **[Audit todo list app](https://github.com/Ogica/todo-list-app/wiki/10.-Audit-todo-list-app)**  
-**[Comparative analysis](https://github.com/Ogica/todo-list-app/wiki/11.-Comparative-analysis)**   
+**[Audits summary](https://github.com/Ogica/todo-list-app/wiki/11.-Comparative-analysis)**   
   
  
