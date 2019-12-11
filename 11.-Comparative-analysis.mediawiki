@@ -82,10 +82,23 @@
 
 |-
 ! scope="row"| Conclusion 
-|* Fast loading and operating
-*Document does not have a meta description
-| | * Does not have a (meta name="viewport") tag with width or initial-scale
-* Improve the semantics of the controls in your application
+|*'''PROS(+)''' 
+*Fast loading and operating
+*Low data transfer and memory consumption
+* MVC architecture implemented
+* UI design well organized and easy to work with
+*'''CONS(-)''' 
+* Limited number of features
+* website is not secure enaugh (needs transfer to HTTPS)
+| |*'''PROS(+)'''
+* UI with lots of options to make your input more precise
+*User friendly design with lots of pictures 
+* Number of useful functionalities 
+* '''CONS(-)'''
+* Loading time
+* JS scripts over weighting performance
+* Commercials increasing loading time, memory consumption and data transfer
+* website not secure enough(needs transfer to HTTPS)
 
 |-
 |}
