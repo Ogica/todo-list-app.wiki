@@ -4,7 +4,7 @@ Todo-list-app is created to make your day easier. In a world of multitasking it 
   **TODO-LIST-APP** documetation _**[here](https://github.com/Ogica/todo-list-app)**_  
   
 **Table of content**   
-**[Introduction](https://github.com/Ogica/todo-list-app/wiki/1.-Introduction)**  
+**[Introduction](https://github.com/Ogica/todo-list-app/wiki/01.-Introduction)**  
 **[List of files](https://github.com/Ogica/todo-list-app/wiki/02.-List-of-files)**  
 **[Model](https://github.com/Ogica/todo-list-app/wiki/03.-Model)**  
 **[Controller](https://github.com/Ogica/todo-list-app/wiki/04.-Controller)**  
